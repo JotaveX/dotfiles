@@ -1,0 +1,9 @@
+dash-to-dock@micxgx.gmail.com
+vertical-workspaces@G-dH.github.com
+pop-shell@system76.com
+appindicatorsupport@rgcjonas.gmail.com
+blur-my-shell@aunetx
+just-perfection-desktop@just-perfection
+monitor@astraext.github.io
+rounded-window-corners@fxgn
+dynamic-music-pill@andbal
